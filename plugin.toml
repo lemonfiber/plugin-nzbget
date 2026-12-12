@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "nzbget"
 name        = "NZBGet"
-version     = "0.19.1"
+version     = "0.19.2"
 description = "Downloads from Usenet"
 without_it  = "No Usenet downloads"
 upstream    = "https://github.com/nzbgetcom/nzbget"
